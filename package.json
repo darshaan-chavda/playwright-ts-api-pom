@@ -1,0 +1,30 @@
+{
+    "name": "playwright-ts-api-pom",
+    "version": "1.0.0",
+    "description": "Playwright Page Object Model for API Testing with TypeScript",
+    "main": "index.js",
+    "scripts": {
+        "test": "npx playwright test",
+        "test:dev": "cross-env TEST_ENV=dev DOTENV_CONFIG_QUIET=true npx playwright test",
+        "test:uat": "cross-env TEST_ENV=uat DOTENV_CONFIG_QUIET=true npx playwright test",
+        "test:headed": "npx playwright test --headed",
+        "test:debug": "npx playwright test --debug",
+        "test:smoke": "npx playwright test --grep @smoke",
+        "test:regression": "npx playwright test --grep @regression",
+        "report": "npx playwright show-report"
+    },
+    "keywords": [],
+    "author": "Darshaan Chavda",
+    "license": "ISC",
+    "type": "commonjs",
+    "devDependencies": {
+        "@playwright/test": "^1.63.0",
+        "@types/node": "^26.6.4",
+        "cross-env": "^10.1.0"
+    },
+    "dependencies": {
+        "ajv": "^8.20.0",
+        "ajv-formats": "^3.0.1",
+        "dotenv": "^18.0.10"
+    }
+}

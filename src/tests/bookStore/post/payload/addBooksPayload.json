@@ -1,0 +1,8 @@
+{
+    "userId": "uuid",
+    "collectionOfIsbns": [
+        {
+            "isbn": "isbn"
+        }
+    ]
+}
